@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LocalLive — Social Commerce Reimagined</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="navbar glass">
+    <div class="nav-inner container">
+      <a href="#hero" class="logo">
+        <span class="live-dot"></span>
+        <span>LocalLive</span>
+      </a>
+
+      <nav class="desktop-nav">
+        <a href="#hero">Home</a>
+        <a href="#feed">Explore</a>
+        <a href="#live-now">Live</a>
+        <a href="#dual-cta">Sellers</a>
+        <a href="#testimonials">Community</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle btn ghost" id="themeToggle" aria-label="Toggle light and dark mode">Dark Mode</button>
+        <button class="icon-btn" aria-label="Search">⌕</button>
+        <button class="btn ghost">Sign In</button>
+        <button class="btn solid">Get Started</button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#hero">Home</a>
+      <a href="#feed">Explore</a>
+      <a href="#live-now">Live</a>
+      <a href="#dual-cta">Sellers</a>
+      <a href="#testimonials">Community</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 1 -->
+    <section class="hero dark-section" id="hero">
+      <div class="particles" id="particles"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy reveal">
+          <p class="watermark">Powered by community</p>
+          <h1>Where Local Sellers Go Live</h1>
+          <p class="sub">
+            Discover, shop, and connect with local businesses through live streams,
+            reels, and real-time community.
+          </p>
+          <div class="hero-cta">
+            <a href="#" class="btn solid glow">Start Selling</a>
+            <a href="#feed" class="btn ghost">Explore Products</a>
+          </div>
+        </div>
+
+        <div class="hero-3d reveal">
+          <div class="phone-scene">
+            <div class="phone">
+              <div class="screen">
+                <div class="screen-top">
+                  <span class="badge live">LIVE</span>
+                  <span class="viewers live-count" data-base="1287">1,287 watching</span>
+                </div>
+                <div class="video-placeholder">Aditi’s Handloom Session</div>
+                <div class="chat">
+                  <p>Riya: Is this available in M? 💜</p>
+                  <p>Vikram: Just bought 2! 🔥</p>
+                  <p>Host: Pinning product now 👇</p>
+                </div>
+                <div class="buy-bar">
+                  <span>Hand-stitched Kurta — ₹899</span>
+                  <button>Buy Now</button>
+                </div>
+              </div>
+            </div>
+
+            <article class="orbit-card orbit-1 glass">
+              <strong>Handmade Pottery Set</strong>
+              <span>₹1,200</span>
+              <small class="live-count" data-base="214">214 live views</small>
+            </article>
+            <article class="orbit-card orbit-2 glass">
+              <strong>Fresh Organic Honey</strong>
+              <span>₹450</span>
+              <small class="live-count" data-base="356">356 live views</small>
+            </article>
+            <article class="orbit-card orbit-3 glass">
+              <strong>Hand-stitched Kurta</strong>
+              <span>₹899</span>
+              <small class="live-count" data-base="489">489 live views</small>
+            </article>
+
+            <div class="reactions">
+              <span>🔥</span><span>❤️</span><span>😍</span><span>🔥</span><span>❤️</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-indicator" href="#live-now">⌄</a>
+    </section>
+
+    <!-- SECTION 2 -->
+    <section class="live-strip dark-band reveal" id="live-now">
+      <div class="container">
+        <h2>Live Now Nearby</h2>
+      </div>
+      <div class="marquee">
+        <div class="marquee-track">
+          <div class="live-card glass tilt-card">
+            <div class="avatar"></div><span class="badge live">LIVE</span>
+            <h4>Meera Crafts</h4><p>Home Decor</p><small class="live-count" data-base="782">782 viewers</small>
+          </div>
+          <div class="live-card glass tilt-card">
+            <div class="avatar"></div><span class="badge live">LIVE</span>
+            <h4>Karthik Organics</h4><p>Groceries</p><small class="live-count" data-base="322">322 viewers</small>
+          </div>
+          <div class="live-card glass tilt-card">
+            <div class="avatar"></div><span class="badge live">LIVE</span>
+            <h4>Nisha Fashion</h4><p>Apparel</p><small class="live-count" data-base="1165">1,165 viewers</small>
+          </div>
+          <div class="live-card glass tilt-card">
+            <div class="avatar"></div><span class="badge live">LIVE</span>
+            <h4>Spice Street</h4><p>Food</p><small class="live-count" data-base="541">541 viewers</small>
+          </div>
+          <div class="live-card glass tilt-card">
+            <div class="avatar"></div><span class="badge live">LIVE</span>
+            <h4>Arjun Tech</h4><p>Gadgets</p><small class="live-count" data-base="958">958 viewers</small>
+          </div>
+          <div class="live-card glass tilt-card">
+            <div class="avatar"></div><span class="badge live">LIVE</span>
+            <h4>Rural Roots</h4><p>Handmade</p><small class="live-count" data-base="437">437 viewers</small>
+          </div>
+          <!-- duplicate for seamless loop -->
+          <div class="live-card glass tilt-card">
+            <div class="avatar"></div><span class="badge live">LIVE</span>
+            <h4>Meera Crafts</h4><p>Home Decor</p><small class="live-count" data-base="782">782 viewers</small>
+          </div>
+          <div class="live-card glass tilt-card">
+            <div class="avatar"></div><span class="badge live">LIVE</span>
+            <h4>Karthik Organics</h4><p>Groceries</p><small class="live-count" data-base="322">322 viewers</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3 -->
+    <section class="light-section features section-pad reveal" id="how">
+      <div class="container">
+        <h2>Selling & Shopping, Reimagined</h2>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="icon3d cube"></div>
+            <h3>Go Live</h3>
+            <p>Start a session, tag products, and let viewers buy in seconds.</p>
+            <div class="diagram">Live camera → Product tag → Instant checkout</div>
+          </article>
+          <article class="feature-card">
+            <div class="icon3d sphere"></div>
+            <h3>Discover & Engage</h3>
+            <p>Scroll reels, follow creators, and build trusted local circles.</p>
+            <div class="diagram">Reels + comments + community reviews</div>
+          </article>
+          <article class="feature-card">
+            <div class="icon3d shield"></div>
+            <h3>Shop with Confidence</h3>
+            <p>Secure checkout, clear returns, and buyer protection baked in.</p>
+            <div class="diagram">Escrow payment → Tracking → Buyer support</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4 -->
+    <section class="dark-section feed section-pad" id="feed">
+      <div class="container">
+        <h2>Your Feed. Your Community.</h2>
+        <div class="filter-pills">
+          <button class="pill active">All</button>
+          <button class="pill">Live Now</button>
+          <button class="pill">Nearby</button>
+          <button class="pill">Trending</button>
+          <button class="pill">Following</button>
+        </div>
+        <div class="masonry">
+          <article class="post glass parallax-layer tall" data-depth="0.2"><h4>Brass Diyas — ₹699</h4><p>by Kavya Arts · 1.2k likes</p></article>
+          <article class="post live-now glass parallax-layer wide" data-depth="0.35"><h4>LIVE NOW: Mango Pickle Batch</h4><p>1,903 watching</p><button class="btn solid">Join</button></article>
+          <article class="post reel glass parallax-layer" data-depth="0.15"><h4>Reel: Saree Draping Tips</h4><p>▶ 40s · 8.4k views</p></article>
+          <article class="post review glass parallax-layer short" data-depth="0.3"><h4>★★★★★</h4><p>"Arrived in 2 days, quality excellent!"</p></article>
+          <article class="post glass parallax-layer tall" data-depth="0.25"><h4>Terracotta Planters — ₹540</h4><p>by ClayNest · 354 comments</p></article>
+          <article class="post reel glass parallax-layer short" data-depth="0.18"><h4>Reel: Street Spice Combo</h4><p>▶ 55s · 6.1k views</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5 -->
+    <section class="spotlight section-pad reveal">
+      <div class="container split">
+        <div class="spot-copy">
+          <h2>Go Live in Seconds</h2>
+          <ul>
+            <li>Real-time chat & reactions</li>
+            <li>Tag and sell products mid-stream</li>
+            <li>Q&A with pinned questions</li>
+            <li>Instant purchase pop-ups for viewers</li>
+            <li>Analytics dashboard post-session</li>
+          </ul>
+          <a href="#download" class="btn ghost">Watch a Demo</a>
+        </div>
+        <div class="spot-screen-wrap">
+          <div class="spot-screen glass">
+            <div class="screen-head">
+              <span class="badge live">LIVE</span>
+              <strong>Priya’s Jewelry Drop</strong>
+            </div>
+            <div class="stream-video">Live video feed</div>
+            <div class="chat-flow">
+              <p>Neha: Show silver variant please!</p>
+              <p>Aman: Ordered one, thanks 🙌</p>
+              <p>Priya: Pinning the combo deal now.</p>
+            </div>
+            <div class="product-dock">
+              <div>Silver Jhumka — ₹749</div>
+              <div>Minimal Ring Set — ₹499</div>
+            </div>
+            <button class="btn solid glow">Buy Now</button>
+            <div class="reactions mini"><span>🔥</span><span>❤️</span><span>😍</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6 -->
+    <section class="dual-cta section-pad" id="dual-cta">
+      <article class="cta-col sellers">
+        <h3>For Sellers</h3>
+        <h2>Reach thousands of local buyers. Live.</h2>
+        <p>Go live, convert fast, and build loyal repeat customers.</p>
+        <button class="btn solid">Start Selling Free</button>
+        <div class="dash-card">Seller Dashboard · GMV +42%</div>
+      </article>
+      <article class="cta-col buyers">
+        <h3>For Buyers</h3>
+        <h2>Discover products you'll actually love.</h2>
+        <p>Shop from trusted local creators with real-time proof.</p>
+        <button class="btn solid">Shop Now</button>
+        <div class="dash-card">Buyer Feed · 12 live deals nearby</div>
+      </article>
+    </section>
+
+    <!-- SECTION 7 -->
+    <section class="stats dark-band section-pad reveal" id="stats">
+      <div class="container stats-grid">
+        <article class="stat glass"><h3 data-counter="10000">0</h3><p>Local Sellers</p></article>
+        <article class="stat glass"><h3 data-counter="500000">0</h3><p>Products Listed</p></article>
+        <article class="stat glass"><h3 data-counter="2000000">0</h3><p>Live Sessions Monthly</p></article>
+        <article class="stat glass"><h3 data-counter="49">0</h3><p>Buyer Satisfaction (4.9★)</p></article>
+      </div>
+    </section>
+
+    <!-- SECTION 8 -->
+    <section class="light-section testimonials section-pad reveal" id="testimonials">
+      <div class="container">
+        <h2>Real Sellers. Real Stories.</h2>
+        <div class="carousel-wrap">
+          <button class="car-btn" id="prev">‹</button>
+          <div class="carousel-3d" id="carousel3d">
+            <article class="t-card glass"><h4>Shreya · Pune</h4><p>"Daily live sessions doubled my orders in 6 weeks."</p><small>₹45k → ₹1.1L / month</small></article>
+            <article class="t-card glass"><h4>Rahul · Jaipur</h4><p>"Community reviews made trust instant."</p><small>₹28k → ₹82k / month</small></article>
+            <article class="t-card glass"><h4>Fatima · Kochi</h4><p>"Live Q&A converts better than static listings."</p><small>1.8x repeat buyers</small></article>
+          </div>
+          <button class="car-btn" id="next">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 9 -->
+    <section class="download dark-section section-pad" id="download">
+      <div class="container download-grid">
+        <div>
+          <h2>Start Your LocalLive Journey Today</h2>
+          <form class="waitlist">
+            <input type="email" placeholder="Enter your email" />
+            <button class="btn coral">Join Waitlist</button>
+          </form>
+        </div>
+        <div class="phones">
+          <div class="phone-mock one glass">Live Feed UI</div>
+          <div class="phone-mock two glass">Checkout UI</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>LocalLive</h3>
+        <p>Empowering local commerce through live connection.</p>
+      </div>
+      <div class="f-links">
+        <a href="#hero">Home</a><a href="#feed">Explore</a><a href="#live-now">Live</a><a href="#dual-cta">Sellers</a><a href="#testimonials">Community</a>
+      </div>
+      <div class="f-social">
+        <a href="#">X</a><a href="#">IG</a><a href="#">YT</a><a href="#">LI</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const body = document.body;
+    const navbar = document.querySelector('.navbar');
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const themeToggle = document.getElementById('themeToggle');
+    const revealEls = document.querySelectorAll('.reveal');
+    const counters = document.querySelectorAll('[data-counter]');
+    const liveCounts = document.querySelectorAll('.live-count');
+    const parallax = document.querySelectorAll('.parallax-layer');
+    const carousel = document.getElementById('carousel3d');
+    const tCards = [...carousel.children];
+    let angle = 0;
+
+    const applyTheme = theme => {
+      body.classList.remove('theme-light', 'theme-dark');
+      body.classList.add(theme === 'light' ? 'theme-light' : 'theme-dark');
+      if (themeToggle) {
+        themeToggle.textContent = theme === 'light' ? 'Dark Mode' : 'Light Mode';
+      }
+    };
+    const savedTheme = localStorage.getItem('locallive-theme');
+    applyTheme(savedTheme === 'light' ? 'light' : 'dark');
+    themeToggle?.addEventListener('click', () => {
+      const isLight = body.classList.contains('theme-light');
+      const nextTheme = isLight ? 'dark' : 'light';
+      applyTheme(nextTheme);
+      localStorage.setItem('locallive-theme', nextTheme);
+    });
+
+    hamburger?.addEventListener('click', () => mobileMenu.classList.toggle('open'));
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 24);
+    });
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => e.isIntersecting && e.target.classList.add('in-view'));
+    }, { threshold: 0.15 });
+    revealEls.forEach(el => observer.observe(el));
+
+    const statObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        counters.forEach(counter => {
+          if (counter.dataset.done) return;
+          const target = +counter.dataset.counter;
+          let cur = 0;
+          const step = Math.max(1, Math.floor(target / 80));
+          const tick = () => {
+            cur += step;
+            if (cur >= target) cur = target;
+            const formatStat = (value, targetValue) => {
+              if (targetValue === 49) return '4.9★';
+              if (targetValue >= 1000000) return (value / 1000000).toFixed(1).replace('.0', '') + 'M+';
+              if (targetValue >= 1000) return (value / 1000).toFixed(0) + 'K+';
+              return new Intl.NumberFormat('en-IN').format(value);
+            };
+            counter.textContent = formatStat(cur, target);
+            if (cur < target) requestAnimationFrame(tick);
+            else counter.dataset.done = '1';
+          };
+          tick();
+        });
+      });
+    }, { threshold: 0.5 });
+    document.getElementById('stats') && statObserver.observe(document.getElementById('stats'));
+
+    setInterval(() => {
+      liveCounts.forEach(el => {
+        const base = +el.dataset.base || 100;
+        const next = base + Math.floor(Math.random() * 12) - 5;
+        el.dataset.base = Math.max(10, next);
+        el.textContent = el.textContent.includes('watching')
+          ? `${new Intl.NumberFormat('en-IN').format(Math.max(10, next))} watching`
+          : `${new Intl.NumberFormat('en-IN').format(Math.max(10, next))} viewers`;
+      });
+    }, 1800);
+
+    const placeCards = () => {
+      tCards.forEach((card, i) => {
+        const theta = (360 / tCards.length) * i + angle;
+        card.style.transform = `rotateY(${theta}deg) translateZ(280px)`;
+      });
+    };
+    placeCards();
+    setInterval(() => { angle += 120; placeCards(); }, 3000);
+    document.getElementById('prev')?.addEventListener('click', () => { angle -= 120; placeCards(); });
+    document.getElementById('next')?.addEventListener('click', () => { angle += 120; placeCards(); });
+
+    // subtle hover tilt for live cards
+    document.querySelectorAll('.tilt-card').forEach(card => {
+      card.addEventListener('mousemove', e => {
+        const r = card.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width - 0.5;
+        const y = (e.clientY - r.top) / r.height - 0.5;
+        card.style.transform = `perspective(700px) rotateY(${x * 12}deg) rotateX(${y * -10}deg) translateY(-6px)`;
+      });
+      card.addEventListener('mouseleave', () => card.style.transform = '');
+    });
+
+    // particle dots
+    const particleWrap = document.getElementById('particles');
+    if (particleWrap) {
+      for (let i = 0; i < 45; i++) {
+        const dot = document.createElement('span');
+        dot.style.left = Math.random() * 100 + '%';
+        dot.style.top = Math.random() * 100 + '%';
+        dot.style.animationDelay = (Math.random() * 6).toFixed(2) + 's';
+        dot.style.animationDuration = (5 + Math.random() * 8).toFixed(2) + 's';
+        particleWrap.appendChild(dot);
+      }
+    }
+  </script>
+</body>
+</html>
